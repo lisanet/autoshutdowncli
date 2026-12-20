@@ -1,0 +1,7 @@
+autoshutdowncli (1.0) stable; urgency=low
+
+  * initial release as cli tool, based on the autoshutdown plugin
+  * changed samoe default values
+
+ -- Simone Karin Lehmann <simone@lisanet.de>  Sun, 20 Dec 2026 20:43:12 +0100
+
