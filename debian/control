@@ -1,0 +1,16 @@
+Source: autoshutdowncli
+Section: misc
+XB-Plugin-Section: utilities
+Priority: optional
+Maintainer: Simone Karin Lehmann <simone@lisanet.de>
+Build-Depends: debhelper-compat (= 13), dh-sequence-single-binary
+Standards-Version: 4.7.2
+
+Package: autoshutdowncli
+Architecture: all
+Depends: fping,jq,net-tools,pm-utils,sysstat,rsyslog,
+         ${misc:Depends}
+Priority: optional
+Description: AutoShutdown Plugin
+ Allow system to be automatically shutdown based on use rather than a specified
+ time.

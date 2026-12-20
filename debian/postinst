@@ -1,0 +1,25 @@
+#!/bin/bash
+
+set -e
+
+case "${1}" in
+    configure)
+
+        if [ -z "${2}" ]; then
+            deb-systemd-helper disable autoshutdowncli.service >/dev/null || :
+            deb-systemd-invoke stop autoshutdowncli.service >/dev/null || :
+        fi
+    ;;
+
+    abort-upgrade|abort-remove|abort-deconfigure)
+    ;;
+
+    *)
+        echo "Postinst called with unknown argument '${1}'" >&2
+        exit 1
+    ;;
+esac
+
+#DEBHELPER#
+
+exit 0
